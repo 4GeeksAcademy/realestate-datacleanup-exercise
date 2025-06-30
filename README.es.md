@@ -1,5 +1,5 @@
 <!--hide-->
-# Proyecto final del prework - Guía paso a paso
+# Proyecto Final del Prework - Guía Paso a Paso
 <!--endhide-->
 
 - Comprender un dataset nuevo.
